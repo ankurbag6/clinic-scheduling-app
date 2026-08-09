@@ -1,0 +1,5 @@
+export const CLINIC_CONFIG = {
+  OPENS: 9,
+  CLOSES: 17,
+  SLOT_INTERVAL_MINUTES: 30,
+};
